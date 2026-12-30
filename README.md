@@ -1,23 +1,20 @@
 ### Dhiranjit Daimary
 
-Master's in Computational Statistics focused on AI/ML and Agentic LLM applications. I build core frameworks from scratch to understand what happens under the hood—from deriving MLEs for loss functions to evals and designing clean, modular system architectures for end-to-end AI/ML pipelines.
+AI Intern at **Zydus Hospitals** · Integrated M.Sc. in Computational Statistics at **VIT Vellore**.  
+I build ML and LLM systems from first principles—from pre-training small language models in PyTorch to full-stack agent architectures, backend APIs, and production healthcare AI.
 
-**Active Projects**
-- [`autarch-agent-runtime`](https://github.com/Dhiranjit/autarch-agent-runtime) — Personal assistant runtime for automating daily workflows with a clean UI, simple interfaces, strict data isolation, prompt-injection boundaries, and a robust permission manager.
-- [`llm-forge`](https://github.com/Dhiranjit/llm-forge) — Modular PyTorch codebase for pre-training small language models (SLMs) from scratch and fine-tuning them with SFT.
+**Featured Projects**
+- [`llm-forge`](https://github.com/Dhiranjit/llm-forge) ([Weights](https://huggingface.co/Dhiran007/forge-360m)) — From-scratch PyTorch pre-training & SFT pipeline (Rust BPE tokenizer, resumable weighted-sampling `np.memmap` dataloader, `bfloat16` + `torch.compile`). Pre-trained **Forge-360M** (RoPE, RMSNorm, 4:1 GQA + QK-Norm, SwiGLU) on 10B tokens, ran packed ChatML SFT, and built an 8-tool chat + eval suite (51.43% zero-shot base avg, 61.8% tool-calling pass).
+- [`orion-pax`](https://github.com/Dhiranjit/orion-pax) — JARVIS-style desktop AI assistant pairing full-duplex Gemini Live (low-latency voice reflexes) with an async reasoning LLM (`FastAPI WebSockets`) for multi-step tool calling, resumable/steerable tasks, shared Markdown memory + compaction, policy-gated Linux & Playwright MCP tools, and a Tauri/React/Three.js HUD.
+- [`arxiv-paper-discovery`](https://github.com/Dhiranjit/arxiv-paper-discovery) — Fine-tuned SciBERT for 25-class multi-label classification across 2.3M+ arXiv papers (0.777 Macro F1, +7pp via class-imbalance weighting and PR-curve threshold tuning), served via FastAPI + Ray Serve with an interactive dashboard.
 
-**Applied LLM Systems**
-- [`steep`](https://github.com/Dhiranjit/steep) — Full-stack YouTube-to-notes app with a clean UI; extracts transcripts via `yt-dlp`, summarizes them with an LLM, and stores notes in SQLite.
-- [`arxiv-paper-discovery`](https://github.com/Dhiranjit/arxiv-paper-discovery) — Fine-tuned SciBERT for multi-label classification of arXiv papers.Trained on 2.3M+ papers across 3 epochs on dual T4 GPUs (Kaggle)
+**Other Builds**
+- [`voice-forge`](https://github.com/Dhiranjit/voice-forge) — Full-cast EPUB-to-audio-theater pipeline using a Gemini Director screenplay pass, persistent Cast Bible, local zero-shot Qwen3-TTS with emotion-clip switching, DSP audio mixing, and a synced browser reader.
+- [`steep`](https://github.com/Dhiranjit/steep) — Local-first YouTube & lecture notes app (`FastAPI` + `SQLite`) extracting timestamped `yt-dlp` transcripts with streaming structured LLM summaries and clickable timestamps.
+- [`rl-forge`](https://github.com/Dhiranjit/rl-forge) *(rebuilding)* — Reinforcement learning from scratch on Connect Four (MDPs and policy/value methods); initial prototype done, queued for a clean rewrite.
 
-**Core Deep Learning from Scratch**
-- [`llm-from-scratch`](https://github.com/Dhiranjit/llm-from-scratch) — Progressive language model implementations from bigrams to causal multi-head self-attention and tokenizers, inspired by Karpathy's *Zero to Hero*.
-- [`autograd-from-scratch`](https://github.com/Dhiranjit/autograd-from-scratch) — Scalar autograd engine extended to vectorized matrix operations in NumPy, used to train an MLP from scratch.
+**Core Stack:** Python · PyTorch · FastAPI · Docker · SQL · R · Linux  
+**AI & Systems:** Pre-training & SFT · Tool Calling & MCP · ONNX · Qdrant · Ray Serve · Playwright · React  
+**Exploring:** Rust
 
-**Reinforcement Learning**
-- [`rl-forge`](https://github.com/Dhiranjit/rl-forge) — Reinforcement learning from scratch on Connect Four, implementing MDPs and policy/value methods.
-
-**Core Stack:** Python · PyTorch · FastAPI · R · SQL · C++ · Linux  
-**Learning:** Rust
-
-[LinkedIn](https://linkedin.com/in/dhiranjit) · [Email](mailto:Dhiranjitdaimary@gmail.com)
+[LinkedIn](https://linkedin.com/in/dhiranjit) · [Hugging Face](https://huggingface.co/Dhiran007) · [Email](mailto:dhiranjitdaimary@gmail.com)
