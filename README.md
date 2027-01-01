@@ -1,6 +1,6 @@
 ### Dhiranjit Daimary
 
-AI Intern at **Zydus Hospitals** · Integrated M.Sc. in Computational Statistics at **VIT Vellore**.  
+AI Intern · Integrated M.Sc. in Computational Statistics at **VIT Vellore**.  
 I build ML and LLM systems from first principles—from pre-training small language models in PyTorch to full-stack agent architectures, backend APIs, and production healthcare AI.
 
 **Featured Projects**
